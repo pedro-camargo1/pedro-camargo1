@@ -7,7 +7,7 @@ Trabalho com TI na **Emplaca.ai**. Além do suporte a usuários e do atendimento
 
 ## Projetos em destaque
 
-- **[Juntaê](https://usejuntae.com.br/)** — sala online que criei para minha equipe ouvir música e compartilhar a tela enquanto trabalha.
+- **[Juntaê](https://usejuntae.com.br/)** — sala online que criei para minha equipe ouvir música e compartilhar a tela enquanto trabalha. [Prévia do código](projetos/juntae/README.md)
 - **[EstágioFácil](https://github.com/pedro-camargo1/EstagioFacil)** — plataforma de estágios com perfis de acesso, filtros de busca e painel de métricas.
 - **[CineWeeknd](https://github.com/pedro-camargo1/CineWeeknd)** — catálogo de filmes integrado ao TMDB, com login e notificações por e-mail.
 - **[E-commerce Dashboard](https://github.com/pedro-camargo1/ecommerce-dashboard)** — painel que transforma planilhas de vendas em indicadores e gráficos interativos.
